@@ -1,0 +1,77 @@
+{
+  "book_id": "soviet-dissident-gothic-nature-civilization",
+  "title": "The Cathedral of Accusation",
+  "tagline": "In a decaying Soviet state, a dissident cataloguing forgotten nature discovers a man trapped in a dam, unearthing a secret that pits the pulse of the earth against the machinery of civilization.",
+  "target_words": 71079,
+  "actual_words": 71079,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Persistence of the Natural World",
+    "Dissidence as Observation",
+    "Decay of Ideology and Infrastructure",
+    "The Weight of Silence and Secrets"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Palimpsest of Names",
+      "words": 5923
+    },
+    {
+      "ch": 2,
+      "title": "The Boiler-Man's Cigarette",
+      "words": 5923
+    },
+    {
+      "ch": 3,
+      "title": "A Liturgy of Decay",
+      "words": 5923
+    },
+    {
+      "ch": 4,
+      "title": "The Cathedral of Accusation",
+      "words": 5923
+    },
+    {
+      "ch": 5,
+      "title": "The Dark of Root Cellars",
+      "words": 5923
+    },
+    {
+      "ch": 6,
+      "title": "The City's Gastric Rumble",
+      "words": 5923
+    },
+    {
+      "ch": 7,
+      "title": "A Needle of Clean Sound",
+      "words": 5923
+    },
+    {
+      "ch": 8,
+      "title": "A Catalogue of Forgotten Connections",
+      "words": 5923
+    },
+    {
+      "ch": 9,
+      "title": "The Custodian's Silence",
+      "words": 5923
+    },
+    {
+      "ch": 10,
+      "title": "A Misplaced Comma",
+      "words": 5923
+    },
+    {
+      "ch": 11,
+      "title": "The River's Digestion",
+      "words": 5923
+    },
+    {
+      "ch": 12,
+      "title": "The Earth's Uncovered Pulse",
+      "words": 5923
+    }
+  ]
+}
